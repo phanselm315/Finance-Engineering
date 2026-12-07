@@ -54,7 +54,7 @@ Every serious failure in this system has been silent, and most of the controls a
 
 Make every failure loud. A pipeline that stops quietly is worse than one that crashes, because you keep trusting it.
 
-A knowledge system lives on its review step. Captured notes that are never processed don't compound. The ingest and the question loop are what turn capture into something I can use. The desktop-side schedules (weekly ingest, bookmark sync, the Sunday brief) have been paused since mid-November, and I've been running them by hand. The Sunday brief is the one part that depends on me showing up, and that habit is still a work in progress.
+A knowledge system lives on its review step. Captured notes that are never processed don't compound. The ingest and the question loop are what turn capture into something I can use. The desktop-side schedules (weekly ingest, bookmark sync, the Sunday brief) were off for about three weeks from mid-November. The Sunday brief is the one part that depends on me showing up, and that habit is still a work in progress.
 
 The vault's stock-idea track grew into its own project, the [Twitter Stock Research Pipeline](../24-twitter-stock-research/) (Project 24).
 

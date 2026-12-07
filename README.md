@@ -12,7 +12,7 @@ Today I do that work at a PE-focused consulting firm, where I build the Office o
 
 ## Selected Work
 
-Six builds carry the thesis. The first runs in production at my current firm, so I describe it rather than link it. The rest run on synthetic or anonymized data with production-style logic.
+Seven builds carry the thesis. The first runs in production at my current firm, so I describe it rather than link it. The last runs my own second brain every day. The rest run on synthetic or anonymized data with production-style logic.
 
 ### [Office of the CFO Skill Suite + Agent Rollout](./projects/30-office-of-the-cfo-skill-suite/)
 
@@ -61,6 +61,15 @@ Six builds carry the thesis. The first runs in production at my current firm, so
 **Approach.** Encode the practice's operating model rather than its prompts. Three layers stay apart: a portable orientation kit a new hire clones, a centrally governed capability library that compounds and is never forked, and per-client engagement workspaces where all the real data stays. The unit is a *capability*: a versioned, stewarded method carrying its inputs, its human procedure, and its known failure modes. Three boundaries run through every task (environment, evidence, authority). Risk tiers match ceremony to blast radius. A two-minute close review turns each engagement into a scrubbed contribution that a steward, not the author, publishes. A coach mode asks a developing consultant for their own read before showing the firm's.
 
 **Result.** Every control in it is a controls habit pointed at a new problem. The clean-room rule is an information barrier. Submit-then-publish is segregation of duties. The evidence labels are a tickmark legend. The tier table is an approval matrix. Design locked at v2 and stress-tested with a new-hire walkthrough; the worked fictional engagement runs the full loop, from a restricted-cash failure caught in a 13-week cash flow to the capability version it bumped. The kit itself hasn't been deployed. Its pattern has: the capability unit, the stewarded library, and the risk tiers now shape how the Office of the CFO skills above get built and promoted.
+
+
+### [Self-Hosted Second Brain: Controlled Knowledge Infrastructure](./projects/07-obsidian-second-brain/)
+
+**Problem.** What a finance team knows lives in inboxes, chat threads and individual laptops, and AI assistants make it worse: every session starts from zero, and nothing it learns lands anywhere durable. The question an owner asks is simple. Where does our knowledge live, and who can touch it?
+
+**Approach.** One markdown vault in a private git repo, a small hardened server, an email address for capture, and a remote MCP server that Claude on the phone, browser, desktop and Claude Code all share. Read broadly, write narrowly: agents can only append a new file to an intake folder, and a review step decides what becomes knowledge. Access is GitHub OAuth plus a one-person allowlist; capture is a sender allowlist with quarantine; sensitive attachments never enter git and get a nightly encrypted copy instead. One writer per shared ledger, and a question loop that fails closed.
+
+**Result.** In use for my own work since July, through one extended outage this fall. Every serious failure so far (a stalled capture path, a filename that froze the desktop, weeks of skipped backups, an expired credential) was silent, and each one is now either prevented or loud. The infrastructure is public as [second-brain-infra](https://github.com/phanselm315/second-brain-infra), with 23 regression tests drawn from those incidents and a design note for running the same pattern inside a firm. That design is not built.
 
 ---
 
