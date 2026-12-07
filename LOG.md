@@ -50,7 +50,7 @@ Every build, in order.
 | 04 | [Business Prompt Library](./projects/04-business-prompt-library/) | 1–2 | 6 production Claude skills: CFO/CCO advisory, SEC compliance, investment accounting, email drafting, website copy, resume. | Mar 2026 |
 | 05 | [Workforce Housing Analyzer](./projects/05-workforce-housing-analyzer/) | 2 | Iterative Excel + AI parcel analysis tool for a Leelanau County land acquisition campaign (v3 → v102+). | Mar 2026 |
 | 06 | [Kalshi Trading](./projects/06-kalshi-trading/) | 2–3 | Academic paper → trading bot → research finding: a paper-trading cohort and a 1,274-market calibration study both showed Kalshi's BTC binaries are well-calibrated with no directional edge. | Apr 2, 2026 |
-| 07 | [Obsidian Second Brain](./projects/07-obsidian-second-brain/) | 2–3 | Knowledge system on Obsidian: standardized capture templates feed Claude-assisted synthesis writing and densely linked maps of content. | Apr 13, 2026 |
+| 07 | [Obsidian Second Brain](./projects/07-obsidian-second-brain/) | 2–3 | Self-hosted second brain on a hardened VPS: email capture, a remote MCP server every Claude surface can use, one append-only write path, and a question loop. Infrastructure public as [second-brain-infra](https://github.com/phanselm315/second-brain-infra). | Apr 13, 2026 |
 | 08 | [Aether Advisors](./projects/08-aether-advisors/) | 2–3 | AI-powered marketing company build: AI image generation, marketing program design, brand strategy, SEO/GEO audits. | Apr 23, 2026 |
 | 09 | [Monthly Financials Builder](./projects/09-monthly-financials-builder/) | 2–3 | Python CLI: auto-assembles board financial package from QBO exports. | Apr 23, 2026 |
 | 10 | [Email Scoring Tool](./projects/04-business-prompt-library/) | 3 | Single-file HTML tool scoring AI-drafted community emails against strict brand voice rules. Folded into the Business Prompt Library page. | Apr 2026 |
@@ -125,6 +125,10 @@ Every build, in order.
 
 - **Remit-to-Cash (Nov 24–27):** New build, and the first one outside private capital. Cash application for a synthetic PE-backed physical therapy rollup, built as a gated Claude Code orchestration where I set the gates and made every call they escalated. v1 (835s and text-layer paper) shipped the day after I started: on its single holdout run all six gates passed, with zero false AUTO_CLEARs and 1,869 of 1,870 fields correct, and an independent verifier reproduced the scorecard. The scanned-paper extension (OCR v2) never produced a false AUTO_CLEAR but failed three gates, so my own release gate blocked it. A v3 round with four targeted fixes passes every gate on dev and waits on its one holdout run. Total model spend $7.35 against a $20 cap. Promoted into Selected Work.
 
+
+**December 2026**
+- **Status sweep (Dec 6):** The Obsidian second brain came back from an outage and got rewritten as what it actually is: infrastructure. The VPS was down for a stretch; bringing it back surfaced three silent failures (the question loop failing every run on expired credentials since late November, the email ingester failing its mail login, and the desktop's nightly sync aborting on conflicts for weeks so the remote sat about two months stale). All three are fixed, and the sync failure now raises an alert instead of exiting quietly. A hardening pass followed: root SSH login off, scoped sudo, OS patched, and a nightly encrypted copy of the attachments that never enter git. The infrastructure is now public as [second-brain-infra](https://github.com/phanselm315/second-brain-infra), cleaned of anything personal, with a design note for running the same pattern inside a firm (a design, not a build). The project README now leads with the controls and the failure record instead of note-taking. Everything else unchanged since Nov 27.
+
 ---
 
-*Started: March 1, 2026 · Updated: November 27, 2026 · Inspired by [@cyrilXBT's roadmap](https://x.com/cyrilXBT).*
+*Started: March 1, 2026 · Updated: December 6, 2026 · Inspired by [@cyrilXBT's roadmap](https://x.com/cyrilXBT).*

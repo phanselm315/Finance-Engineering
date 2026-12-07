@@ -2,7 +2,7 @@
 
 The working inventory of what I build with. It's the operational companion to the one-paragraph **Stack** blurb in the [README](./README.md) — that's the pitch, this is the parts list. Kept current so the stack itself compounds instead of scattering across projects.
 
-*Last updated: 2026-11-27*
+*Last updated: 2026-12-06*
 
 ---
 
@@ -25,7 +25,10 @@ The working inventory of what I build with. It's the operational companion to th
 
 - **PostgreSQL** — system of record for the deterministic cores.
 - Local file-based context/memory stores — the persistent "brain" files that carry state between sessions (see [Wacker Advisors OS](./projects/16-wacker-advisors-os/)).
-- **VPS host** — the [Obsidian second brain](./projects/07-obsidian-second-brain/)'s capture and intake jobs run hosted rather than laptop-bound, so ingest keeps running unattended and the vault is reachable from mobile. An email-to-intake path feeds it; a vault MCP bridge is next.
+- **VPS host (Hetzner, Ubuntu)**: the [Obsidian second brain](./projects/07-obsidian-second-brain/) runs hosted: an email-to-intake ingester, a remote MCP server, and the question loop, all as systemd services under a non-root user. Code public at [second-brain-infra](https://github.com/phanselm315/second-brain-infra).
+- **Caddy**: TLS on 443 for the vault MCP server, TLS-ALPN challenge so nothing listens on port 80.
+- **FastMCP**: the remote MCP server, with GitHub OAuth plus a one-person allowlist.
+- **rclone (crypt)**: nightly client-side-encrypted copy of server-only attachments to Google Drive; copy, never sync.
 
 ## Firm Platform — Office of the CFO Rollout
 
